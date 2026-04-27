@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#172554" />
+  <path fill="#fcd34d" d="M110 134h292v244H110z" opacity=".12" />
+  <path fill="#38bdf8" d="M124 154h264v36H124z" />
+  <path fill="#fcd34d" d="M145 222h222v28H145zM145 282h172v28H145z" />
+  <text x="256" y="405" fill="#fff" font-family="Arial, sans-serif" font-size="96" font-weight="800" text-anchor="middle">NIA</text>
+</svg>

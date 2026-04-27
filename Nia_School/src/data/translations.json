@@ -1,0 +1,75 @@
+{
+  "en": {
+    "summer_camp": "Summer Camp Registration",
+    "home": {
+      "title": "Welcome to NIA School",
+      "subtitle": "Register easily for educational, language, and training programs.",
+      "register": "Start Registration",
+      "view_courses": "View Courses",
+      "programs_available": "Programs Available",
+      "languages": "Languages",
+      "educational_support": "Educational Support",
+      "vocational_courses": "Vocational Courses",
+      "summer_activities": "Summer Activities"
+    },
+    "nav": {
+      "home": "Home",
+      "courses": "Courses",
+      "register": "Register"
+    },
+    "footer": {
+      "copyright": "© 2026 NIA School. All rights reserved.",
+      "school_name": "NIA School"
+    },
+    "courses": {
+      "title": "NIA School Programs",
+      "heading": "Available Courses",
+      "subtitle": "Browse available courses and register for the program that fits you.",
+      "register_button": "Register Now",
+      "full": "Full",
+      "available": "Available"
+    },
+    "register": {
+      "title": "NIA School",
+      "heading": "Student Registration",
+      "subtitle": "Fill in the information below. The school administration will contact you."
+    }
+  },
+  "ar": {
+    "summer_camp": "تسجيل معسكر الصيف",
+    "home": {
+      "title": "مرحبا بك في مدرسة نيا",
+      "subtitle": "سجل بسهولة في البرامج التعليمية واللغات والتدريب.",
+      "register": "ابدأ التسجيل",
+      "view_courses": "عرض الدورات",
+      "programs_available": "البرامج المتاحة",
+      "languages": "اللغات",
+      "educational_support": "الدعم التعليمي",
+      "vocational_courses": "الدورات المهنية",
+      "summer_activities": "أنشطة الصيف"
+    },
+    "nav": {
+      "home": "الرئيسية",
+      "courses": "الدورات",
+      "register": "التسجيل"
+    },
+    "footer": {
+      "copyright": "© 2026 مدرسة نيا. جميع الحقوق محفوظة.",
+      "school_name": "مدرسة نيا"
+    },
+    "courses": {
+      "title": "برامج نيا",
+      "heading": "الدورات المتاحة",
+      "subtitle": "تصفح الدورات المتاحة والتسجيل في البرنامج المناسب لك.",
+      "register_button": "سجل الآن",
+      "full": "ممتلئة",
+      "available": "متاح"
+    },
+    "register": {
+      "title": "مدرسة نيا",
+      "heading": "تسجيل الطالب",
+      "subtitle": "أملأ المعلومات أدناه. سيتواصل معك فريق إدارة المدرسة."
+    }
+  }
+}
+
